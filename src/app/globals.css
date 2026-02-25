@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --orange: #FF5C1A;
+  --teal: #00C9A7;
+  --navy: #1a1a2e;
+  --yellow: #FFD23F;
+  --cream: #FFFCF5;
+  --pink: #FF6B9D;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--navy);
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+}
+
+::selection {
+  background: var(--orange);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+}
